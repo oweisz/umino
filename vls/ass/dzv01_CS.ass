@@ -63,17 +63,17 @@ Dialogue: 0,0:01:50.96,0:01:52.16,Default,,0000,0000,0000,,Rozumím!
 Dialogue: 0,0:01:52.36,0:01:54.46,Default,,0000,0000,0000,,Přepínám na autopilota!
 Dialogue: 0,0:01:56.63,0:01:58.15,Default,,0000,0000,0000,,Tak a je to...!!
 Dialogue: 0,0:02:03.91,0:02:05.82,Default,,0000,0000,0000,,Vnitřní teplota\Npřekročila 40 °C!
-Dialogue: 0,0:02:05.82,0:02:09.43,Default,,0000,0000,0000,,Ještě poroste, procedura X!!
-Dialogue: 0,0:02:09.43,0:02:11.23,Default,,0000,0000,0000,,Procedura X!
+Dialogue: 0,0:02:05.82,0:02:09.43,Default,,0000,0000,0000,,Ještě poroste, manévr X!!
+Dialogue: 0,0:02:09.43,0:02:11.23,Default,,0000,0000,0000,,Manévr X!
 Dialogue: 0,0:02:11.51,0:02:13.74,Default,,0000,0000,0000,,Rychle!\NJsme v atmosféře!!
 Dialogue: 0,0:02:13.74,0:02:17.20,Default,,0000,0000,0000,,Sakra, sakra... sakra...
 Dialogue: 0,0:02:17.36,0:02:21.26,Default,,0000,0000,0000,,Zasekl se mi zip!
-Dialogue: 0,0:02:27.09,0:02:30.78,Default,,0000,0000,0000,,Uf... Procedura X\Njakžtakž proběhla.
+Dialogue: 0,0:02:27.09,0:02:30.78,Default,,0000,0000,0000,,Uf... Manévr X\Njakžtakž proběhl.
 Dialogue: 0,0:02:30.78,0:02:32.36,Default,,0000,0000,0000,,Cos dělal?
 Dialogue: 0,0:02:32.82,0:02:33.67,Default,,0000,0000,0000,,Co asi!
 Dialogue: 0,0:02:33.67,0:02:36.00,Default,,0000,0000,0000,,Všechno se tu rozpadá!!
 Dialogue: 0,0:02:36.24,0:02:40.57,Default,,0000,0000,0000,,Proč jen nemáme\Nklimatizaci?!
-Dialogue: 0,0:02:40.57,0:02:43.22,Default,,0000,0000,0000,,Snad jen my\Nmáme proceduru X.
+Dialogue: 0,0:02:40.57,0:02:43.22,Default,,0000,0000,0000,,Snad jen my\Nmáme manévr X.
 Dialogue: 0,0:02:43.28,0:02:45.91,Default,,0000,0000,0000,,Ve skafandrech se upečeme.
 Dialogue: 0,0:02:45.91,0:02:48.44,Default,,0000,0000,0000,,Malá firma - velké problémy.
 Dialogue: 0,0:02:48.84,0:02:53.44,Default,,0000,0000,0000,,Zde vesmírná loď Střelec,\Nžádáme o povolení k přistání.
@@ -142,7 +142,7 @@ Dialogue: 0,0:05:48.70,0:05:50.43,Default,,0000,0000,0000,,Domov! Domov!
 Dialogue: 0,0:05:50.82,0:05:52.53,Default,,0000,0000,0000,,Hej! Jsem doma!!
 Dialogue: 0,0:05:52.76,0:05:54.84,Default,,0000,0000,0000,,Ááááá!! Táta!
 Dialogue: 0,0:05:54.92,0:05:56.24,Default,,0000,0000,0000,,- Dárky!\N- Dárečky!
-Dialogue: 0,0:05:56.28,0:05:59.58,Default,,0000,0000,0000,,Klid!\NNa každého dojde!
+Dialogue: 0,0:05:56.28,0:05:59.58,Default,,0000,0000,0000,,Klid!\NNa každýho dojde!
 Dialogue: 0,0:05:59.63,0:06:02.98,Default,,0000,0000,0000,,Kameny z Měsíce.\NPodělte se!
 Dialogue: 0,0:06:03.18,0:06:05.14,Default,,0000,0000,0000,,Jéé!!\NSem, sem!
 Dialogue: 0,0:06:06.10,0:06:08.16,Default,,0000,0000,0000,,{\i1}Kde jsi byl včera?{\i0}
@@ -203,7 +203,7 @@ Dialogue: 0,0:08:59.31,0:09:00.46,Default,,0000,0000,0000,,Mrňousek!
 Dialogue: 0,0:09:00.61,0:09:03.42,Default,,0000,0000,0000,,Jen si smlsnu.
 Dialogue: 0,0:09:03.47,0:09:05.38,Default,,0000,0000,0000,,Vylížu talířek.
 Dialogue: 0,0:09:05.48,0:09:07.50,Default,,0000,0000,0000,,Vezmu tě do náruče.
-Dialogue: 0,0:09:07.54,0:09:11.01,Default,,0000,0000,0000,,Tak prosím, už pojď..!
+Dialogue: 0,0:09:07.54,0:09:11.01,Default,,0000,0000,0000,,Tak prosím, už pojď!
 Dialogue: 0,0:09:11.78,0:09:13.39,Default,,0000,0000,0000,,Nebuď tak netrpělivý.
 Dialogue: 0,0:09:13.86,0:09:15.14,Default,,0000,0000,0000,,To tělíčko.
 Dialogue: 0,0:09:15.18,0:09:17.94,Default,,0000,0000,0000,,Napíchnu vidličkou!
